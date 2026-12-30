@@ -1,5 +1,5 @@
 context:
-  version: "0.5.0"
+  version: "0.5.5"
 
 package:
   name: tirith
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/sheeki03/tirith/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: bcde1306c0229dff305f9469ce1a47bc05f588342e77e901a6cfaa04e29a0ccb
+  sha256: 3e7e7df628ef15f5d8a668e4aeb12760eeaf6b3d0c1b4a007124fb19de0dc168
 
 build:
   number: 0
